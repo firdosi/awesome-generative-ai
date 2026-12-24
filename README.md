@@ -11,6 +11,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Recommended reading](#recommended-reading)
 - [Text](#text)
 - [Coding](#coding)
+- - [RAQIM](https://raqim.pro/) - Hosted remote MCP server for persistent project memory, structured briefs, and multi-angle content workflows across ChatGPT, Claude, Gemini, and Cursor.
 - [Agents](#agents)
 - [Image](#image)
 - [Video](#video)
